@@ -1,0 +1,27 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Datasets & competition outputs
+*.csv
+*.zip
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
